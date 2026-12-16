@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+    <File Path="SKILL.md" />
+  </Folder>
+  <Project Path="GraphSearchLab.vcxproj" Id="1015383b-f473-45f2-a41f-ac741effe089" />
+  <Project Path="Task2_NetworkRoute/Task2_NetworkRoute.vcxproj" Id="d0dccc4a-9728-4d4b-a33c-1e621d07180b" />
+  <Project Path="Task3_NetworkAudit/Task3_NetworkAudit.vcxproj" Id="8f4d18fb-04d9-4ab8-a805-8a8681d17b9d" />
+</Solution>
